@@ -541,7 +541,7 @@ $('#pcards').innerHTML=P.map(card).join('');
 const C=2*Math.PI*52;
 $('#rings').innerHTML=RINGS.map(r=>`<div class="ring"><div class="wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bgc" cx="60" cy="60" r="52"/><circle class="fg" cx="60" cy="60" r="52" data-v="${r.v}"/></svg><b>+${r.v}%<small>de los participantes</small></b></div><div><h3>${r.t}</h3><p>${r.d}</p><p class="rq">${r.q}</p></div></div>`).join('');
 $('#sdif').innerHTML=SD.map(([a,b,v])=>`<div class="sdr"><span>${a}</span><div class="bar" role="img" aria-label="Más cerca de ${b} que de ${a}"><i class="dot" data-v="${v}"></i></div><span>${b}</span></div>`).join('');
-{const play=el=>{if(el.id==='cloud')el.classList.add('vis');el.querySelectorAll('.fg').forEach(c=>c.style.strokeDasharray=(C*c.dataset.v/100)+' 1000');el.querySelectorAll('.dot').forEach(d=>d.style.left=d.dataset.v+'%');};
+{const play=el=>{if(el.id==='cloud')el.classList.add('vis');el.querySelectorAll('.fg').forEach(c=>c.style.strokeDasharray=(C*c.dataset.v/100)+' 1000');el.querySelectorAll('.dot').forEach(d=>d.style.left=(100-(100-d.dataset.v)*.5)+'%');};
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const targets=[$('#cloud'),$('#rings'),$('#sdif')];
  if(reduce||!('IntersectionObserver' in window))targets.forEach(play);
