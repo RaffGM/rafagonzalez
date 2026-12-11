@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafael González · Speaker</title>
+<meta name="description" content="Rafael González Montes de Oca: conferencias y talleres de transformación, colaboración, negociación, liderazgo inteligente e innovación. +2,000 sesiones, +70,000 profesionales, 8 países. Fundador de Train!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Source+Sans+3:wght@400;600;700&family=Permanent+Marker&display=swap">
+<style>
+/* VOICE: escenario con energía, trato de negocio; habla a directores de RH, capacitación y organizadores de eventos.
+   IDEA: el logo de Train!: la figura roja que se estira hacia la estrella amarilla, sobre el círculo azul noche.
+   PICTURE: Rafael en plena sesión, recortado y grande sobre el navy, con el trazo rojo de la estrella detrás.
+   COLOUR and TYPE: navy #2b2f45 dominante, rojo Train! #cb3225, amarillo estrella #ecc323; Barlow Condensed 800 + Source Sans 3; Permanent Marker sólo para notas a mano.
+   LAYOUT: sitio de varias páginas por #ruta: Inicio, Programas (+ una página por programa), Sobre Rafael, Contratar. CTA personal repetido. */
+:root{color-scheme:light;--navy:#2b2f45;--navy2:#343950;--navy3:#1d2032;--red:#cb3225;--redd:#a8261b;--star:#ecc323;--ink:#15171f;--paper:#f8f6f1;--line:#e4dfd4;--mut:#5b5e6d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.03;margin:0;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(36px,4.6vw,54px)}h3{font-size:25px;font-weight:700}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(52px,7vw,100px) max(5vw,18px)}.in{max-width:1200px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:700 17px 'Source Sans 3';text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}.btn.r{background:var(--red);color:#fff}.btn.r:hover{background:var(--redd)}
+.btn.y{background:var(--star);color:var(--ink)}.btn.o{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--star);outline-offset:3px}
+.k{font:400 21px 'Permanent Marker',cursive;color:var(--red)}
+.mut{color:var(--mut)}
+.pend{border:2px dashed #c9c2b2;border-radius:14px;padding:18px 20px;color:var(--mut);background:#fff9}.pend b{color:var(--ink)}
+[data-view]{display:none}[data-view].on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:#f8f6f1f2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:16px;height:72px;max-width:1280px;padding:0 max(3vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:48px}.brand b{font:800 23px/1 'Barlow Condensed'}.brand small{display:block;font:600 12.5px 'Source Sans 3';color:var(--mut)}
+.top nav{display:flex;gap:2px;margin-left:auto}
+.top nav a{text-decoration:none;font-weight:600;padding:9px 12px;border-radius:9px}
+.top nav a:hover{background:#ece6da}.top nav a.on{color:var(--red)}
+.top .btn{min-height:44px;padding:0 18px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border:0;background:#ece6da;border-radius:12px;font-size:22px}
+@media(max-width:900px){.top nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--paper);flex-direction:column;padding:10px 16px 18px;border-bottom:1px solid var(--line)}.top nav.open{display:flex}.burger{display:block}.top .cta-top{display:none}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:31;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px #0004}
+.wa svg{width:32px;height:32px;fill:#fff}
+</style>
+<header class="top"><div class="in">
+ <a class="brand" href="#inicio"><img src="img/marca.png" alt=""><span><b>Rafael González</b><small>Speaker · Fundador de Train!</small></span></a>
+ <button class="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+ <nav aria-label="Páginas"><a href="#inicio">Inicio</a><a href="#programas">Programas</a><a href="#sobre-rafael">Sobre Rafael</a><a href="#contratar">Contratar</a></nav>
+ <a class="btn r cta-top" href="#contratar">Contrata a Rafael</a>
+</div></header>
+<a class="wa" href="https://wa.me/525530302333" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg></a>
+
+<main>
+<!-- ============ INICIO ============ -->
+<div data-view="inicio">
+<style>
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
+.hero::before{content:'';position:absolute;right:-12vw;top:-10vw;width:62vw;height:62vw;max-width:880px;max-height:880px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#3c4262,var(--navy3) 72%)}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:30px;align-items:end}
+.hero .txt{padding-bottom:clamp(40px,6vw,80px)}
+.hero .k{color:var(--star)}
+.hero h1{font-size:clamp(48px,6.6vw,92px);margin:10px 0 18px}
+.hero h1 em{font-style:italic;color:#ff7d70}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);color:#dfe2ee;max-width:33em;margin:0 0 28px}
+.hero .lead b{color:#fff}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.play{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;min-height:50px;padding:0 6px}
+.play i{width:46px;height:46px;border-radius:50%;border:2px solid #fff8;display:grid;place-items:center;font-style:normal}
+.hero .pic{position:relative;align-self:end;margin-right:-2vw}
+.hero .pic img{width:auto;max-width:100%;max-height:min(600px,70vh);margin-left:auto;filter:drop-shadow(0 30px 40px #0007);position:relative}
+.hero .pic svg{position:absolute;left:4%;top:-4%;width:46%;opacity:.95}
+.trust{background:var(--navy3);color:#aeb3cc;padding:18px max(5vw,18px);overflow:hidden}
+.trust .row{display:flex;gap:42px;white-space:nowrap;width:max-content;animation:roll 55s linear infinite;font:700 22px 'Barlow Condensed';letter-spacing:.3px}
+.trust .row span{color:#e4e6f0;opacity:.82}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}.hero .pic{max-width:520px;margin:0 auto}.hero .txt{padding-bottom:10px}}
+</style>
+<section class="hero band"><div class="in">
+ <div class="txt">
+  <div class="k">¡Speaker de alto impacto!</div>
+  <h1>Conferencias y talleres que <em>mueven a tu equipo</em> a la acción</h1>
+  <p class="lead">Rafael González lleva <b>más de 2,000 conferencias y talleres</b> en transformación, colaboración, negociación, liderazgo inteligente e innovación, con contenidos sólidos y un estilo ágil, interactivo y de aplicación inmediata.</p>
+  <div class="ctas"><a class="btn r" href="#contratar">Contrata a Rafael</a><a class="play" href="#video"><i>▶</i>Mira el video (1:28)</a></div>
+ </div>
+ <div class="pic">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#9c1f16"/><stop offset="1" stop-color="#ef4b3c"/></linearGradient></defs><path d="M10 98 C30 70 55 40 86 14 L82 9 C50 34 24 64 4 94Z" fill="url(#g1)"/><path d="M90 0l2.6 5.3 5.8.9-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.9z" fill="#ecc323"/></svg>
+  <img src="img/escenario.webp" alt="Rafael González durante una conferencia" width="1100" height="1021">
+ </div>
+</div></section>
+<div class="trust" aria-label="Marcas con las que ha trabajado"><div class="row" id="trust"></div></div>
+
+<style>
+.nums{background:#fff;border-bottom:1px solid var(--line)}
+.nums .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.nums div{border-left:4px solid var(--red);padding:4px 0 4px 16px}
+.nums b{display:block;font:800 clamp(40px,5vw,64px)/1 'Barlow Condensed';color:var(--navy)}
+.nums span{color:var(--mut);font-weight:600}
+@media(max-width:720px){.nums .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="nums band" style="padding-block:40px" aria-label="Trayectoria en cifras"><div class="in">
+ <div><b>+2,000</b><span>conferencias y talleres</span></div><div><b>+70,000</b><span>profesionales capacitados</span></div><div><b>8</b><span>países</span></div><div><b>+28</b><span>años frente a grupos</span></div>
+</div></section>
+
+<style>
+.vid .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.vid video{width:100%;aspect-ratio:16/9;border-radius:18px;background:#000;box-shadow:0 24px 50px #1d203033}
+.vid ul{list-style:none;padding:0;margin:18px 0 26px;display:grid;gap:10px}
+.vid li{display:flex;gap:10px}.vid li::before{content:'★';color:var(--star);font-size:20px;line-height:1.3}
+@media(max-width:820px){.vid .in{grid-template-columns:1fr}}
+</style>
+<section class="vid band" id="video"><div class="in">
+ <video controls preload="metadata" poster="img/reel_poster.jpg" playsinline><source src="media/reel.mp4" type="video/mp4"></video>
+ <div><div class="k">Conócelo en 90 segundos</div><h2>Así se vive una sesión con Rafael</h2>
+  <ul><li>Contenidos sólidos, presentados de forma positiva, ágil y atractiva.</li><li>Interacción constante: los participantes piensan, se cuestionan y practican.</li><li>Aplicación inmediata, fácil, directa y observable.</li></ul>
+  <a class="btn r" href="#contratar">Llévalo a tu evento</a></div>
+</div></section>
+
+<style>
+.sol{background:var(--navy2);color:#fff}
+.sol .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.sol a{display:block;text-decoration:none;background:#ffffff0d;border:1px solid #ffffff1c;border-radius:16px;padding:22px;transition:background .2s}
+.sol a:hover{background:#ffffff1a}
+.sol a b{display:block;font:800 26px/1.05 'Barlow Condensed';margin-bottom:8px}
+.sol a span{color:#cdd1e3;font-size:16px}
+.sol a em{display:block;margin-top:12px;font-style:normal;color:var(--star);font-weight:700}
+@media(max-width:900px){.sol .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.sol .grid{grid-template-columns:1fr}}
+</style>
+<section class="sol band"><div class="in">
+ <div class="k" style="color:var(--star)">¿Qué necesita tu equipo?</div>
+ <h2>Elige el reto. Rafael lleva la solución.</h2>
+ <div class="grid" id="retos"></div>
+</div></section>
+
+<style>
+.cloud{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 22px;margin:26px 0 10px;padding:26px 20px;background:#fff;border:1px solid var(--line);border-radius:22px}
+.cloud span{font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:1.05;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.cloud.vis span{opacity:1;transform:none}
+.tst .grid{columns:3 300px;column-gap:18px;margin-top:30px}
+.q{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;margin:0 0 18px;position:relative}
+.q::before{content:'“';position:absolute;top:-6px;left:16px;font:800 70px/1 'Barlow Condensed';color:var(--red)}
+.q p{margin:18px 0 12px;font-size:18px}
+.q footer{font-size:14px;color:var(--mut)}
+.tst .pend{margin-top:6px}
+</style>
+<section class="tst band"><div class="in">
+ <div class="k">Lo que dicen los participantes</div>
+ <h2>«Las dos horas se me fueron volando»</h2>
+ <p class="mut" style="margin:14px 0 0;max-width:46em">Al pedir a los participantes que describieran las sesiones con sus propias palabras, estas fueron las expresiones más frecuentes:</p>
+ <div class="cloud" id="cloud" aria-label="Palabras con que los participantes describen las sesiones"></div>
+ <div class="grid" id="tst"></div>
+ <div class="pend"><b>Por completar:</b> testimonios de directores o responsables de RH con nombre, cargo, empresa y foto (con su permiso). Son los que más pesan para quien contrata.</div>
+</div></section>
+
+<style>
+.ev{background:var(--navy3);color:#fff}
+.ev .top2{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}
+.ev .top2 p{color:#c9cde0;max-width:36em;margin:10px 0 0}
+.rings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.ring{background:#ffffff0a;border:1px solid #ffffff1a;border-radius:20px;padding:22px;display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center}
+.ring svg{width:120px;height:120px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:12}
+.ring .bgc{stroke:#ffffff1f}.ring .fg{stroke:var(--star);stroke-linecap:round;stroke-dasharray:0 1000;transition:stroke-dasharray 1.4s cubic-bezier(.2,.8,.2,1)}
+.ring .num{position:relative}
+.ring .wrap{position:relative;width:120px;height:120px}
+.ring .wrap b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 32px 'Barlow Condensed';color:#fff;text-align:center;line-height:.9}
+.ring .wrap b small{display:block;font:700 11px/1.1 'Source Sans 3';color:#c9cde0;margin-top:4px;max-width:70px}
+.ring h3{font-size:22px;color:#fff;margin-bottom:6px}.ring p{margin:0;color:#c9cde0;font-size:15.5px}
+.ring .rq{font-style:italic;color:#aeb3cc;font-size:14px;margin-top:8px}
+.sd{margin-top:22px;background:#ffffff0a;border:1px solid #ffffff1a;border-radius:20px;padding:26px clamp(18px,3vw,34px)}
+.sd h3{color:#fff;font-size:26px}.sd>p{color:#c9cde0;margin:6px 0 20px}
+.sdr{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) minmax(0,190px);gap:16px;align-items:center;padding:7px 0}
+.sdr span{font-size:15.5px;color:#aeb3cc;text-align:right}.sdr span:last-child{text-align:left;color:#fff;font-weight:700}
+.sdr .bar{height:12px;border-radius:999px;background:linear-gradient(90deg,#cb3225,#f08a24 30%,#ecc323 55%,#5fc46a);position:relative}
+.sdr .dot{position:absolute;top:50%;left:0;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#fff;border:5px solid var(--navy);box-shadow:0 0 0 3px #fff,0 4px 12px #0008;transition:left 1.4s cubic-bezier(.2,.8,.2,1)}
+.src{font-size:13px;color:#8d92ad;margin-top:16px}
+@media(max-width:960px){.rings{grid-template-columns:1fr}}@media(max-width:480px){.ring{grid-template-columns:1fr;justify-items:start}}
+@media(max-width:640px){.sdr{grid-template-columns:1fr 1fr;gap:6px 10px}.sdr .bar{grid-column:1/-1;grid-row:2}.sdr span{text-align:left}.sdr span:last-child{text-align:right}}
+</style>
+<section class="ev band" id="resultados"><div class="in">
+ <div class="top2"><div><div class="k" style="color:var(--star)">Resultados medidos</div><h2>Así califican los participantes sus sesiones</h2><p>Cuando se les pregunta directamente, la respuesta es casi unánime. Ninguno respondió que no le aportó valor, que no cubrió sus expectativas o que podrá aplicar poco.</p></div><a class="btn y" href="#contratar">Quiero estos resultados</a></div>
+ <div class="rings" id="rings"></div>
+ <div class="sd"><h3>¿Cómo describen la experiencia?</h3><p>Promedio de las evaluaciones de los participantes, entre dos extremos:</p><div id="sdif"></div></div>
+ <p class="src">Fuente: evaluaciones de participantes en sesiones de Rafael González / Train!.</p>
+</div></section>
+
+<style>
+.gal{padding-block:0}
+.gal .strip{display:grid;grid-template-columns:2fr 1.2fr 1.2fr;grid-template-rows:240px 240px;gap:8px}
+.gal figure{margin:0;overflow:hidden;position:relative}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figure:first-child{grid-row:span 2}
+.gal figcaption{position:absolute;left:12px;bottom:10px;color:#fff;font-weight:700;text-shadow:0 1px 6px #000a}
+@media(max-width:720px){.gal .strip{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.gal figure:first-child{grid-column:span 2;grid-row:auto}}
+</style>
+<section class="gal" aria-label="Galería"><div class="strip">
+ <figure><img src="img/f_grupo.webp" alt="Rafael con un grupo de participantes al final de una sesión" loading="lazy"><figcaption>Equipos que terminan con energía</figcaption></figure>
+ <figure><img src="img/f_escenario.webp" alt="Rafael en el escenario con micrófono" loading="lazy"></figure>
+ <figure><img src="img/f_auditorio.webp" alt="Rafael frente a un auditorio" loading="lazy"></figure>
+ <figure><img src="img/f_negociacion.webp" alt="Rafael escribiendo la palabra Negociación" loading="lazy" style="object-position:left"></figure>
+ <figure><img src="img/retrato_casual.webp" alt="Retrato de Rafael González" loading="lazy" style="object-position:top"></figure>
+</div></section>
+
+<style>
+.progh .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 18px 36px #1d203024}
+.pc .im{aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--navy)}
+.pc .im svg{width:100%;height:100%;display:block}
+.pc .im span{position:absolute;left:12px;top:12px;background:var(--star);color:var(--ink);font:700 13px 'Source Sans 3';border-radius:999px;padding:3px 11px}
+.pc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc p{margin:0;color:var(--mut);font-size:16px}
+.pc em{margin-top:auto;font-style:normal;font-weight:700;color:var(--red)}
+@media(max-width:900px){.progh .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.progh .grid{grid-template-columns:1fr}}
+</style>
+<section class="why band"><div class="in">
+ <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap"><div><div class="k">Por qué funciona</div><h2>El modelo IMPACTA</h2></div><a class="btn o" href="#impacta" style="color:var(--navy)">Conoce el modelo</a></div>
+ <div class="row"><div><b>Contenidos sólidos e innovadores</b><span>Modelos actuales basados en premisas de éxito confiables.</span></div><div><b>Estilo ágil e interactivo</b><span>Participación activa de todos los asistentes.</span></div><div><b>Proximidad</b><span>Alineados contigo y con los objetivos del proyecto.</span></div><div><b>Adaptación a tu cultura</b><span>A la medida de tu gente, tus valores y tus retos.</span></div><div><b>Orientación a la aplicación</b><span>Aplicación fácil, inmediata, directa y observable.</span></div></div>
+</div></section>
+
+<section class="progh band"><div class="in">
+ <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap"><div><div class="k">Programas</div><h2>Conferencias, talleres y sesiones</h2></div><a class="btn o" href="#programas" style="color:var(--navy)">Ver todos los programas</a></div>
+ <div class="grid" id="pcards"></div>
+</div></section>
+
+<style>
+.close{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.close h2{font-size:clamp(40px,5.6vw,70px)}
+.close p{font-size:20px;color:#ffe2de;margin:16px auto 30px;max-width:36em}
+.close .ctas{justify-content:center}.close .btn.o{color:#fff}
+</style>
+<section class="close band"><div class="in">
+ <h2>Tu próximo evento puede ser el que todos recuerden</h2>
+ <p>Cuéntale a Rafael qué necesita tu equipo y recibe una propuesta a la medida: presencial, virtual o híbrida, en español o inglés.</p>
+ <div class="ctas"><a class="btn y" href="#contratar">Contrata a Rafael</a><a class="btn o" href="https://wa.me/525530302333" target="_blank" rel="noopener">WhatsApp directo</a></div>
+</div></section>
+</div>
+
+<!-- ============ PROGRAMAS ============ -->
+<div data-view="programas">
+<style>
+.ph{background:var(--navy);color:#fff;padding-bottom:44px}
+.ph h1{font-size:clamp(44px,6vw,78px);margin-top:8px}.ph .k{color:var(--star)}
+.ph p{color:#d6d9e8;font-size:19px;max-width:40em;margin:14px 0 0}
+.proof{display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center;margin-top:22px;color:#d6d9e8}.proof b{color:var(--star);font:800 22px 'Barlow Condensed'}.proof a{color:#fff;font-weight:700}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.filters button{min-height:42px;padding:0 18px;border-radius:999px;border:2px solid #ffffff40;background:transparent;color:#fff;font:700 16px 'Source Sans 3';cursor:pointer}
+.filters button.on{background:var(--star);border-color:var(--star);color:var(--ink)}
+.plist{display:grid;gap:18px}
+.pl{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;transition:box-shadow .2s}
+.pl:hover{box-shadow:0 18px 36px #1d203020}
+.pl>svg{width:100%;height:100%;min-height:200px;display:block}
+.pl .bd{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.pl .tg{display:flex;gap:8px;flex-wrap:wrap}.pl .tg span{font:700 13px 'Source Sans 3';background:#efe9dd;border-radius:999px;padding:3px 11px}
+.pl .tg span:first-child{background:var(--star)}
+.pl h3{font-size:30px}.pl p{margin:0;color:var(--mut)}.pl em{font-style:normal;font-weight:700;color:var(--red);margin-top:auto}
+.esp{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}.esp span{background:var(--navy);color:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+@media(max-width:760px){.pl{grid-template-columns:1fr}.pl>svg{aspect-ratio:16/9;min-height:0;height:auto}}
+</style>
+<section class="ph band"><div class="in">
+ <div class="k">Programas</div><h1>Elige el formato que necesita tu evento</h1>
+ <p>Cada programa combina contenidos sólidos con una metodología ágil e interactiva, y se adapta a tu equipo, tu industria y tu objetivo.</p>
+ <div class="proof"><span><b>+92%</b> de los participantes dicen que el programa les aporta mucho valor</span><span><b>+96%</b> dicen que superó sus expectativas</span><a href="#resultados">Ver resultados →</a></div>
+ <div class="filters" role="group" aria-label="Filtrar programas"><button class="on" data-f="">Todos</button><button data-f="Conferencia">Conferencias</button><button data-f="Taller">Talleres</button><button data-f="Sesión">Sesiones</button></div>
+</div></section>
+<section class="band"><div class="in"><div class="plist" id="plist"></div>
+ <h3 style="margin-top:44px">Especialidades</h3><div class="esp" id="esp"></div>
+</div></section>
+</div>
+
+<!-- ============ PROGRAMA (detalle) ============ -->
+<div data-view="programa" id="pdet"></div>
+
+<!-- ============ SOBRE RAFAEL ============ -->
+<div data-view="sobre-rafael">
+<style>
+.ab{background:var(--navy);color:#fff;overflow:hidden}
+.ab .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(26px,5vw,70px);align-items:center}
+.ab img{border-radius:20px;box-shadow:0 30px 60px #0006}
+.ab .k{color:var(--star)}.ab h1{font-size:clamp(44px,5.8vw,76px);margin:8px 0 18px}
+.ab p{color:#d9dcea;font-size:19px;margin:0 0 14px}
+.tl{list-style:none;margin:30px 0 0;padding:0;position:relative}
+.tl::before{content:'';position:absolute;left:92px;top:6px;bottom:6px;width:3px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:80px 1fr;gap:28px;padding:0 0 26px;position:relative}
+.tl li::before{content:'';position:absolute;left:85px;top:8px;width:17px;height:17px;border-radius:50%;background:var(--red);border:3px solid var(--paper)}
+.tl b{font:800 22px/1.2 'Barlow Condensed';color:var(--navy);text-align:right}
+.tl h3{font-size:23px}.tl p{margin:4px 0 0;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4vw,60px)}
+.imp{background:var(--navy3);color:#fff}
+.imp .mod{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:34px}
+.imp .stones svg{width:100%;height:auto;display:block}
+.imp .pil{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:p}
+.imp .pil li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:16px;background:#ffffff0b;border:1px solid #ffffff18;border-radius:16px;padding:16px 18px}
+.imp .pil li::before{content:counter(p);width:46px;height:46px;border-radius:50%;background:var(--red);display:grid;place-items:center;font:800 26px 'Barlow Condensed';color:#fff}
+.imp .pil b{display:block;font:800 25px/1.1 'Barlow Condensed';margin-bottom:4px;color:#fff}
+.imp .pil span{color:#cfd3e4;font-size:16.5px}
+@media(max-width:820px){.imp .mod{grid-template-columns:1fr}.imp .stones{max-width:220px;margin:0 auto}}
+.why{background:#fff;border-block:1px solid var(--line)}
+.why .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.why .row div{border-top:4px solid var(--red);padding-top:14px}
+.why .row b{display:block;font:800 23px/1.1 'Barlow Condensed';color:var(--navy);margin-bottom:6px}
+.why .row span{color:var(--mut);font-size:15.5px}
+@media(max-width:900px){.why .row{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.why .row{grid-template-columns:1fr}}
+.imp .p5{display:none}
+.imp .p5 div{border-radius:16px;background:linear-gradient(160deg,#3d4360,#272b40);padding:18px;min-height:150px;border:1px solid #ffffff14}
+.imp .p5 b{font:800 54px/1 'Barlow Condensed';color:#ff7d70}
+.imp .pend{margin-top:18px;background:#ffffff0d;border-color:#ffffff40;color:#d3d6e6}.imp .pend b{color:#fff}
+.med{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.med li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.med b{display:block;font:800 22px 'Barlow Condensed';color:var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}.facts b{display:block;color:var(--red);font-size:15px}
+@media(max-width:820px){.ab .in,.two{grid-template-columns:1fr}.imp .p5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="ab band"><div class="in">
+ <img src="img/retrato.webp" alt="Retrato de Rafael González Montes de Oca" width="767" height="745" loading="lazy">
+ <div><div class="k">Sobre Rafael</div><h1>Rafael González Montes de Oca</h1>
+  <p>Speaker de alto impacto en transformación, colaboración, negociación, liderazgo inteligente e innovación para equipos y organizaciones.</p>
+  <p>Más de 28 años ayudando a las personas a incrementar su impacto y contribuyendo con los equipos y organizaciones para liderar con propósito y adoptar culturas transformadoras y de crecimiento continuo.</p>
+  <div class="ctas" style="margin-top:22px"><a class="btn r" href="#contratar">Contrata a Rafael</a></div></div>
+</div></section>
+
+<section class="band"><div class="in two">
+ <div><h2>Una trayectoria construida frente a grupos</h2>
+  <p style="margin-top:18px">Los primeros grupos con los que trabajó, que en un inicio se conformaban por participantes igual o más jóvenes que él, le hicieron ver que para causar un impacto en una audiencia el tema debía ser innovador y muy sólido, pero al mismo tiempo ser presentado de una forma positiva y propositiva, ágil y atractiva.</p>
+  <p>Esa convicción la mantiene al día de hoy, con el compromiso de generar habilidades y activar mejoras en forma inmediata, fácil, directa y observable, siempre que está frente a un grupo.</p>
+  <div class="facts"><div><b>Idiomas</b>Español e inglés</div><div><b>Modalidades</b>Presencial, virtual e híbrida</div><div><b>Formatos</b>Conferencias, talleres y sesiones estratégicas</div><div><b>Alcance</b>Desde Ciudad de México, con experiencia en 8 países</div></div>
+ </div>
+ <ol class="tl">
+  <li><b>17 años</b><div><h3>Su primera sesión frente a un grupo</h3><p>Desde entonces no ha dejado de impartir conferencias, dirigir talleres y conducir sesiones estratégicas.</p></div></li>
+  <li><b>7 años</b><div><h3>Speaker y facilitador en un despacho de capacitación</h3></div></li>
+  <li><b>2005</b><div><h3>Funda Train!</h3><p>Firma especializada en el desarrollo de habilidades estratégicas que contribuyen directamente al logro de los objetivos individuales, grupales y organizacionales.</p></div></li>
+  <li><b>Docencia</b><div><h3>Ibero, Tec de Monterrey y Universidad de San Diego</h3><p>Educación Continua de la Universidad Iberoamericana, Programas Empresariales del Tec de Monterrey y catedrático instructor del Centro de Educación Profesional y Corporativa de la Universidad de San Diego.</p></div></li>
+  <li><b>2025</b><div><h3>Presidente de la Latam Speakers Association</h3><p>Comprometido con una comunidad de talento que aporte valor significativo a las organizaciones y a la industria de las reuniones.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="imp band" id="impacta"><div class="in">
+ <div class="k" style="color:var(--star)">Metodología propia</div><h2>El modelo IMPACTA</h2>
+ <p style="color:#d3d6e6;max-width:44em;margin:14px 0 0;font-size:19px">Un modelo de intervención basado en el balance entre 5 aspectos esenciales que conforman un planteamiento integral y aseguran el impacto y la utilidad de cada sesión.</p>
+ <div class="mod">
+  <div class="stones"><svg viewBox="0 0 300 330" role="img" aria-label="Cinco piedras en equilibrio, una por cada aspecto del modelo">
+   <defs><radialGradient id="st" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></radialGradient></defs>
+   <ellipse cx="150" cy="318" rx="120" ry="10" fill="#000" opacity=".3"/>
+   <g><ellipse cx="150" cy="270" rx="118" ry="44" fill="#5b6183"/><ellipse cx="150" cy="270" rx="118" ry="44" fill="url(#st)"/><text x="150" y="281" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="30" fill="#fff">5</text></g>
+   <g><ellipse cx="146" cy="200" rx="98" ry="36" fill="#ecc323"/><ellipse cx="146" cy="200" rx="98" ry="36" fill="url(#st)"/><text x="146" y="211" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="30" fill="#2b2f45">4</text></g>
+   <g><ellipse cx="153" cy="140" rx="82" ry="30" fill="#cb3225"/><ellipse cx="153" cy="140" rx="82" ry="30" fill="url(#st)"/><text x="153" y="150" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="28" fill="#fff">3</text></g>
+   <g><ellipse cx="148" cy="88" rx="66" ry="25" fill="#e9e3d6"/><ellipse cx="148" cy="88" rx="66" ry="25" fill="url(#st)"/><text x="148" y="97" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="26" fill="#2b2f45">2</text></g>
+   <g><ellipse cx="151" cy="44" rx="50" ry="20" fill="#8d93b3"/><ellipse cx="151" cy="44" rx="50" ry="20" fill="url(#st)"/><text x="151" y="52" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="24" fill="#fff">1</text></g>
+  </svg></div>
+  <ol class="pil">
+   <li><div><b>Contenidos sólidos e innovadores</b><span>No impartimos temas tradicionales ni contenidos superfluos, sino modelos actuales y que se basan en premisas de éxito confiables.</span></div></li>
+   <li><div><b>Estilo ágil e interactivo</b><span>Los contenidos se presentan con una forma dinámica de impartición y se combinan en forma equilibrada con recursos, actividades y ejercicios que propician el involucramiento y la participación activa de todos los asistentes.</span></div></li>
+   <li><div><b>Proximidad</b><span>Trabajamos siempre muy cercanos a quien tiene a su cargo el proyecto o la sesión para asegurarnos de tener todos los antecedentes y mantenernos completamente alineados a los objetivos del esfuerzo de aprendizaje.</span></div></li>
+   <li><div><b>Adaptación a la cultura de la organización</b><span>Nos involucramos profundamente para conocer los valores institucionales, la forma en que surgió la necesidad, sus objetivos, el perfil de los participantes y los retos que enfrentan en sus actividades cotidianas, y adecuarnos con flexibilidad a la forma de trabajo de la organización.</span></div></li>
+   <li><div><b>Total orientación a la aplicación</b><span>Cada sesión, desde su diseño, forma de presentación, actividades didácticas, ejemplos y proyección, hasta los recursos de seguimiento que la acompañan, está dirigida a propiciar la aplicación fácil, inmediata, directa y observable en las actividades cotidianas.</span></div></li>
+  </ol>
+ </div>
+</div></section>
+
+<section class="band"><div class="in two">
+ <div><h2>En medios</h2>
+  <ul class="med"><li><b>Grupo Imagen</b>Colaborador invitado en temas de negocios.</li><li><b>La Crónica</b>Columnista del diario.</li><li><b>BluNet Radio</b>Colaborador especialista en negociación y estrategia.</li><li><b>Revistas y portales</b>Artículos en <i>Bien Común</i>, <i>Inversionista</i> y distintos portales ejecutivos.</li></ul>
+  <div class="pend" style="margin-top:14px"><b>Por completar:</b> títulos, fechas y enlaces de los artículos y participaciones que quieras destacar.</div></div>
+ <div><h2>Train!</h2>
+  <img src="img/train_completo.png" alt="Train! Aprendizaje y desempeño" style="width:min(240px,60%);margin:22px 0" loading="lazy">
+  <p>Firma de aprendizaje organizacional fundada en 2005 por Rafael González, especializada en el desarrollo de habilidades estratégicas para personas, equipos y organizaciones.</p></div>
+</div></section>
+</div>
+
+<!-- ============ CONTRATAR ============ -->
+<div data-view="contratar">
+<style>
+.ct .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(26px,5vw,70px);align-items:start}
+.ct h1{font-size:clamp(44px,5.6vw,74px);margin:8px 0 16px}
+.ct .side p{font-size:19px;color:var(--mut)}
+.steps{list-style:none;padding:0;margin:24px 0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 21px 'Barlow Condensed'}
+.direct{display:grid;gap:10px;margin-top:20px}
+.direct a{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:700}
+.direct a span{color:var(--mut);font-weight:600;overflow-wrap:anywhere;text-align:right}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px);box-shadow:0 24px 50px #1d20301a;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:700;font-size:15px;align-content:start}
+input,select,textarea{font:16px 'Source Sans 3';border:1.5px solid #d7d1c4;border-radius:12px;padding:12px 14px;background:#fdfcf9;color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid #ecc32366;border-color:var(--star)}
+.req{color:var(--red)}
+.send{display:flex;gap:10px;flex-wrap:wrap}
+.msg{font-size:15px;color:var(--mut)}
+@media(max-width:860px){.ct .in{grid-template-columns:1fr}}@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section class="ct band"><div class="in">
+ <div class="side"><div class="k">Contratar</div><h1>Hagamos de tu evento algo memorable</h1>
+  <p>Cuéntanos de tu evento. Con estos datos Rafael puede responderte con una propuesta a la medida desde el primer contacto.</p>
+  <ol class="steps"><li><div><b>Cuéntanos de tu evento</b><br><span class="mut">Fecha, asistentes y lo que quieres lograr.</span></div></li><li><div><b>Recibe una propuesta</b><br><span class="mut">El programa y formato que mejor responde a tu objetivo.</span></div></li><li><div><b>Vive la sesión</b><br><span class="mut">Contenidos sólidos con aplicación inmediata.</span></div></li></ol>
+  <div class="direct"><a href="https://wa.me/525530302333" target="_blank" rel="noopener">WhatsApp<span>+52 55 3030 2333</span></a><a href="mailto:contacto@rafagonzalez.com.mx">Correo<span>contacto@rafagonzalez.com.mx</span></a><a href="https://www.linkedin.com/in/rafagonzalezspeaker" target="_blank" rel="noopener">LinkedIn<span>in/rafagonzalezspeaker</span></a></div>
+ </div>
+ <form id="frm" novalidate>
+  <label><span>Nombre <span class="req">*</span></span><input name="nombre" id="f-nombre" autocomplete="name" required></label>
+  <label><span>Empresa u organización <span class="req">*</span></span><input name="empresa" id="f-empresa" autocomplete="organization" required></label>
+  <label>Cargo<input name="cargo" id="f-cargo" autocomplete="organization-title"></label>
+  <label>Correo<input name="correo" id="f-correo" type="email" autocomplete="email"></label>
+  <label>Teléfono<input name="tel" id="f-tel" type="tel" autocomplete="tel"></label>
+  <label>Tipo de evento<select name="tipo" id="f-tipo"><option value="">Selecciona</option><option>Convención o congreso</option><option>Kick off o arranque de año</option><option>Reunión de ventas</option><option>Capacitación para equipos</option><option>Evento de integración</option><option>Otro</option></select></label>
+  <label>Programa de interés<select name="programa" id="f-programa"><option value="">Aún no lo sé</option></select></label>
+  <label>Fecha tentativa<input name="fecha" id="f-fecha" type="date"></label>
+  <label>Número de asistentes<select name="asist" id="f-asist"><option value="">Selecciona</option><option>Menos de 30</option><option>30 a 100</option><option>100 a 300</option><option>300 a 1,000</option><option>Más de 1,000</option></select></label>
+  <label>Modalidad<select name="modo" id="f-modo"><option value="">Selecciona</option><option>Presencial</option><option>Virtual</option><option>Híbrida</option></select></label>
+  <label class="full">Ciudad o sede<input name="sede" id="f-sede"></label>
+  <label class="full">¿Qué quieres que tu equipo logre?<textarea name="obj" id="f-obj"></textarea></label>
+  <div class="full send"><button class="btn r" type="submit" data-via="wa">Enviar por WhatsApp</button><button class="btn o" type="submit" data-via="mail" style="color:var(--navy)">Enviar por correo</button></div>
+  <p class="full msg" id="fmsg" role="status">Al enviar se abre WhatsApp o tu correo con la solicitud ya escrita.</p>
+ </form>
+</div></section>
+</div>
+</main>
+
+<style>
+.foot{background:var(--ink);color:#b6b9c8;padding:44px max(5vw,18px) 34px;font-size:15px}
+.foot .in{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:26px}
+.foot img{height:70px;background:#fff;border-radius:12px;padding:6px 10px}
+.foot h4{color:#fff;margin:0 0 10px;font:700 18px 'Barlow Condensed'}
+.foot a{display:block;color:#e4e6ef;text-decoration:none;padding:3px 0}
+.foot .bt{grid-column:1/-1;border-top:1px solid #ffffff1c;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+@media(max-width:760px){.foot .in{grid-template-columns:1fr 1fr}}
+</style>
+<footer class="foot"><div class="in">
+ <div><img src="img/train.png" alt="Train!"><p>Conferencias, talleres y sesiones estratégicas para equipos y organizaciones.</p></div>
+ <div><h4>Páginas</h4><a href="#inicio">Inicio</a><a href="#programas">Programas</a><a href="#sobre-rafael">Sobre Rafael</a><a href="#contratar">Contratar</a></div>
+ <div><h4>Contacto</h4><a href="https://wa.me/525530302333" target="_blank" rel="noopener">+52 55 3030 2333</a><a href="mailto:contacto@rafagonzalez.com.mx">contacto@rafagonzalez.com.mx</a><a href="https://www.linkedin.com/in/rafagonzalezspeaker" target="_blank" rel="noopener">LinkedIn</a></div>
+ <div><h4>Comunidad</h4><a href="https://speakerslatam.org/speakers/rafael-gonzalez-montes-de-oca/" target="_blank" rel="noopener">Presidente de la Latam Speakers Association</a></div>
+ <div class="bt"><span>© <span id="yr"></span> Rafael González Montes de Oca · Train!</span><span>Vista previa del sitio rafagonzalez.com.mx</span></div>
+</div></footer>
+
+<style>
+.pdh{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.pdh .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pdh .back{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center;margin-bottom:12px}
+.pdh .tag{display:inline-block;background:var(--star);color:var(--ink);font:700 14px 'Source Sans 3';border-radius:999px;padding:3px 12px}
+.pdh h1{font-size:clamp(40px,5.2vw,70px);margin:12px 0 14px}
+.pdh .sub{font-size:21px;color:#ffb0a7;font-weight:600;margin:0 0 20px}
+.pdh .cov{border-radius:20px;aspect-ratio:16/9;width:100%;height:auto;display:block;box-shadow:0 30px 60px #0006}
+.pdb .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(26px,5vw,64px);align-items:start}
+.pdb p{margin:0 0 15px;font-size:18px}
+.pdb h2{font-size:34px;margin:30px 0 14px}
+.ideal{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ideal li{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.ideal li::before{content:'✓';color:var(--red);font-weight:800}
+.cont{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:c}
+.cont li{counter-increment:c;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 66px;position:relative}
+.cont li::before{content:counter(c);position:absolute;left:16px;top:14px;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font:800 21px/36px 'Barlow Condensed';text-align:center}
+.cont b{display:block;font:700 21px 'Barlow Condensed'}
+.aside{position:sticky;top:92px;display:grid;gap:14px}
+.box{background:var(--navy);color:#fff;border-radius:20px;padding:24px}
+.box h3{font-size:28px;margin-bottom:12px}.box dl{margin:0 0 18px;display:grid;gap:8px}.box dt{font-size:13px;color:#aeb3cc;font-weight:700}.box dd{margin:0;font-weight:600}
+.box .btn{width:100%;margin-top:8px}.box .btn.o{color:#fff}
+.pq{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}.pq p{font-size:17px;margin:0 0 8px}.pq small{color:var(--mut)}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+@media(max-width:860px){.pdh .in,.pdb .in{grid-template-columns:1fr}.aside{position:static}.more{grid-template-columns:1fr}}
+</style>
+
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WA='525530302333',MAIL='contacto@rafagonzalez.com.mx';
+const CLIENTES=['Grupo Modelo','Stanhome','Danone','Mercedes-Benz','Bic','Citibanamex','Bayer','SAP','Oracle','Coca-Cola','Johnson & Johnson','Samsung','DHL','AXA','Fundación Teletón','American Chamber of Commerce','IKEA','Cinépolis','MetLife','LG','MAPFRE','Santander','HERDEZ'];
+const ESP=['Desarrollo personal','Equipos colaborativos','Gestión del cambio','Inteligencia sistémica','Liderazgo','Motivación','Negociación','Transformación cultural'];
+const T1=['Lo mejor del evento sin duda la conferencia de cambio personal, sentí como si la hubieran hecho justo para mí.','La plática fue de muy alta calidad, es increíble que todos los conceptos que se dieron se pueden aplicar a toda la vida laboral y personal.','Aprendí, reflexioné, pensé y me divertí. Una excelente conferencia.','Muy enriquecedor, no solo el dominio del tema, sino la manera tan dinámica de llevar la exposición, el manejo de espacios, los ejemplos y la interacción con el público.'];
+const T2=['Me impresionó la forma en que Rafa hizo amena y entretenida la conferencia, las dos horas se me fueron volando, gran experiencia.','Todo muy bien explicado y con buen fundamento, he tomado muchas pláticas, pero esta ha sido sin duda la mejor desde que entré a la empresa.','Te felicito por la dinámica con que compartes tus conocimientos, me motivaste a ser un mejor gerente y mejor persona.','Estoy muy contenta de haber participado en este evento, me quedé con todo el ánimo de dar más a mi equipo, iniciaré la aplicación hoy mismo.'];
+const P=[
+{id:'transformacion',k:'Conferencia',t:'El código de la transformación',sub:'De la persona que eres a la que sabes que puedes ser',img:'img/f_escenario.webp',reto:'Activar el cambio y la mejora personal',
+ corto:'Activa un estado de crecimiento constante para enfrentar un entorno cambiante y demandante.',pdf:'media/ficha-transformacion.pdf',
+ p:['Con una metodología dinámica e interactiva se presentan elementos para activar un estado de crecimiento constante, necesario para enfrentar los retos que plantea un entorno altamente cambiante y demandante.','Mediante una combinación equilibrada entre contenidos innovadores, ejercicios ilustrativos y recursos basados en la mayor asimilación e impacto, se plantea a los participantes el factor esencial que da origen a los procesos de cambio personal y permite abandonar estados de conformismo; activa, impulsa y ayuda a mantener una orientación hacia la transformación, a partir de una sana insatisfacción que activa procesos de mejora proactiva constante.','Se plantea cómo el mayor reto para activar estos procesos está en lograr cambiar de modelos mentales, es decir, las formas de pensamiento que determinan cómo nos desempeñamos, trabajamos e interactuamos. Este punto se ejemplifica con una actividad ágil y reveladora que permite observar las diferentes reacciones que suele haber frente a la necesidad de sustituir los modelos de pensamiento por otros mejores, desde la resistencia inconsciente hasta la convicción.','Es una sesión sumamente energética que propicia en forma natural y cercana que los participantes piensen, se cuestionen positivamente, hagan consciencia sobre aspectos que desean modificar y se vayan con la convicción de activar procesos de transformación y mejora; todo, en un estilo entretenido, ágil y atractivo.'],
+ ideal:['Equipos que se enfrentan a retos, metas altas y entornos de negocio de alta competencia.','Kick offs, eventos de inicio o cierre de periodo, reuniones de planteamiento de objetivos y lanzamientos de campañas.','Eventos que buscan una conferencia de impacto para los distintos perfiles de colaboradores.','Reuniones en las que se espera activar a los asistentes con propuestas que vayan más allá de la motivación momentánea.'],c:[],q:T1},
+{id:'colaboracion',k:'Conferencia',t:'La clave de la colaboración',sub:'De la suma de esfuerzos al impacto compartido',img:'img/f_grupo.webp',reto:'Equipos que colaboran de verdad',
+ corto:'De equipos individualistas a modelos colaborativos que priorizan la contribución a los objetivos comunes.',pdf:'media/ficha-colaboracion.pdf',
+ p:['En una realidad en que las metas son cada vez más altas y los entornos más demandantes, la diferencia entre los equipos está en la capacidad de generar colaboración auténtica basada en la suma de esfuerzos, la combinación de fortalezas y el enriquecimiento mutuo.','En esta conferencia se ofrece a los participantes un conjunto de pautas claras y accionables para pasar de equipos individualistas, de responsabilidad limitada y enfoque en los intereses de cada persona o grupo, a modelos colaborativos que priorizan la aportación y la contribución a los objetivos grupales y organizacionales.','Se plantea la colaboración como el resultado de la aportación generosa de todo lo que conforma la riqueza de cada uno de los integrantes del equipo: su historia, sus experiencias de vida, los retos que ha superado y los aprendizajes que ha ido acumulando.','La conferencia se imparte con un estilo ágil e interactivo y se complementa con actividades atractivas que ilustran con claridad los temas, con un tono de reto positivo que propicia el involucramiento activo de todos los asistentes. Los participantes salen con consciencia y convicción sobre la relevancia de la colaboración y la suma de talento, fortalezas y esfuerzos.'],
+ ideal:['Equipos que se enfrentan a retos, metas altas y entornos de negocio de alta competencia.','Organizaciones que pretenden mejorar el trabajo en equipo dentro de sus áreas.','Equipos que esperan sentirse más unidos e integrados.','Áreas en que los resultados están fuertemente determinados por la interacción y colaboración.'],c:[],q:T2},
+{id:'negociacion',k:'Taller',t:'Altas habilidades de negociación',sub:'Negociar más, más fácilmente y con mejores resultados',img:'img/f_negociacion.webp',reto:'Negociaciones con mejores resultados',
+ corto:'Conocimientos, criterios, modelos y técnicas para alcanzar resultados exitosos en cada negociación.',
+ p:['Este es un programa de alto impacto que aporta conocimientos, criterios, modelos y técnicas que permiten a los participantes desempeñarse adecuadamente y aumentar significativamente las probabilidades de alcanzar resultados exitosos en cada ocasión en que participen en la búsqueda de un acuerdo.','El taller está diseñado con una combinación entre contenidos innovadores y sólidos, y una metodología didáctica muy ágil y atractiva, completamente orientada a la aplicación inmediata, directa, fácil y observable.','El compromiso es que todos los participantes en este programa estén negociando más, más fácilmente y con mejores resultados.'],
+ c:[['Nociones esenciales de la negociación','Los fundamentos de lo que son las negociaciones y lo que sucede en ellas, con una orientación cognitivo-conductual.'],['El negociador','Los elementos que permiten que una persona consistentemente incremente su capacidad para alcanzar acuerdos positivos fácilmente y con resultados exitosos.'],['La estrategia en la negociación','Modelos y herramientas para implementarla constantemente, y un recurso de planeación aplicable a cualquier negociación, que incluso permite coordinar un esfuerzo estratégico.'],['Los resultados en una negociación','Cuáles pueden ser los distintos resultados en una negociación y qué factores conducen a cada uno de ellos.']],q:[]},
+{id:'liderazgo',k:'Taller',t:'Liderazgo inteligente',sub:'Del liderazgo por carisma al liderazgo por inteligencia',img:'img/f_auditorio.webp',reto:'Líderes que deciden mejor',
+ corto:'Altos niveles de pensamiento y análisis para comprender las situaciones y tomar mejores decisiones.',
+ p:['Cada vez se ha hecho más importante desarrollar en los líderes de equipos y tomadores de decisión la capacidad de manejar altos niveles de pensamiento y análisis que les permitan procesar la información, comprender el origen de las situaciones y la forma de incidir en ellas tomando decisiones adecuadas.','Esta habilidad está presente en forma prioritaria en prácticamente todos los análisis y proyecciones sobre habilidades del futuro del trabajo.','En este programa se desarrolla esta capacidad estratégica de una forma ágil, atractiva y aplicable, mediante una metodología didáctica interactiva con ejemplos, casos y técnicas para poner en práctica los modelos propuestos.'],
+ c:[['El pensamiento y los resultados','La relación entre 3 factores que se combinan para generar resultados.'],['Del liderazgo por carisma al liderazgo por inteligencia','Por qué la propuesta de liderazgo que se planteó por más de un siglo ya no es vigente, y cómo el liderazgo basado en inteligencia responde a las habilidades del futuro del trabajo.'],['Niveles de pensamiento','Bajo, intermedio y estratégico: sus elementos distintivos, los factores que los propician, sus efectos y la forma de avanzar entre ellos.'],['Sesgos y trampas mentales','Cómo evitar, distinguir y corregir el pensamiento distorsionado; en particular, 5 afectaciones comunes que conducen a errores de criterio.'],['Modelos de análisis para la toma de decisiones','Aproximaciones para comprender integralmente las situaciones, determinar causas, interpretar información, definir acciones, medir e incidir en los resultados.']],q:[]},
+{id:'train-to-impact',k:'Taller',t:'Train to Impact!',sub:'Training the Trainers: habilidades de speaker que cualquier persona puede aplicar en sus presentaciones',img:'',reto:'Presentaciones que conectan',
+ corto:'Modelos, técnicas y recursos para presentaciones, capacitaciones y sesiones grupales memorables.',dur:'12 horas efectivas, sugeridas en 3 sesiones de 4 horas',ases:true,
+ p:['Este taller tiene por objetivo ofrecer modelos, técnicas y recursos que ayuden a desarrollar en los participantes la habilidad de diseñar y hacer presentaciones, impartir programas de capacitación o dirigir sesiones grupales de alto impacto que conecten con la audiencia y transmitan los mensajes en forma memorable.','Lo anterior, mediante un programa diseñado para maximizar el aprendizaje a través de contenidos sólidos e innovadores, participación activa y práctica observable.'],
+ c:[['Rompiendo paradigmas: de la oratoria al impacto en presentaciones','La evolución de los modelos tradicionales para hacer presentaciones y conducir sesiones grupales, y las propuestas de nueva generación.'],['La identidad del presentador y el uso de sus fortalezas','El balance entre la autenticidad y el personaje del presentador: cualidades personales al servicio del impacto, autenticidad, conexión personal, innovación, diseño de la experiencia de la audiencia y elementos de creación de marca aplicados a la identidad al presentar.'],['El diseño de una presentación','Diseño de la experiencia aplicado a presentaciones: diseño del mensaje y de la presentación, recursos verbales y visuales, uso de la voz, comunicación no verbal, manejo de espacios, estructuración de mensajes, storytelling y story delivering, interacción y manejo de la audiencia. Además, criterios para presentadores de alto nivel: la diferencia entre las presentaciones comunes y las sobresalientes.'],['Factores a considerar por modalidad de sesión','Conferencia, curso o taller y sesiones de trabajo en equipo: de integración, de ideación y de análisis estratégico.']],q:[]},
+{id:'gestion-cambio',k:'Taller',t:'Elementos para la gestión exitosa del cambio',sub:'Comprender, enfrentar y liderar los procesos de transformación',img:'',reto:'Cambios que sí se concretan',
+ corto:'Claves para comprender los procesos de transformación, sus retos y los recursos para implementarlos con éxito.',dur:'8 horas efectivas, sugeridas en 2 sesiones de 4 horas',ases:true,
+ p:['Este es un taller en el que se ofrecen elementos clave para comprender los procesos de transformación, los retos que representan y los recursos para implementarlos en forma exitosa.','Lo anterior, mediante una combinación de contenidos sólidos e innovadores y un estilo didáctico ágil, interactivo y altamente atractivo para los participantes.'],
+ c:[['Manejo positivo de los procesos organizacionales de cambio','Los elementos que permiten que las estructuras y los procesos sean adaptados para facilitar la transformación, con especial atención a la alineación de todos los factores en torno a objetivos de cambio compartidos: factores que determinan el cambio, elementos grupales que definen la agilidad para asumir nuevas realidades, el proceso de cambio, y obstáculos comunes con los recursos para superarlos.'],['El factor humano en los procesos de cambio','Los procesos de adaptación que experimentan los integrantes de una organización y que, bien gestionados, contribuyen a lograr las metas de evolución: la resistencia al cambio de modelos mentales, la importancia de la convicción y la visión compartida, y 4 principios para la disposición y apertura ante el cambio.'],['Teoría de la supervivencia aplicada a cambios organizacionales','A partir de la reacción observada frente a situaciones críticas, imprevistas y no deseadas, descubrimientos y propuestas aplicables a cualquier persona y grupo: todos somos sobrevivientes; criterios para superar las situaciones adversas; fragilidad, resistencia, resiliencia y antifragilidad en los equipos de trabajo.']],q:[]},
+{id:'alto-desempeno',k:'Taller',t:'Desarrollo de equipos de alto desempeño',sub:'Suma de talento y esfuerzos en torno a objetivos comunes',img:'',reto:'Equipos de alto desempeño',
+ corto:'Talento sumado, enriquecimiento mutuo y esfuerzo compartido para resultados con calidad, cumplimiento y compromiso.',dur:'8 horas efectivas, sugeridas en 2 sesiones de 4 horas',ases:true,
+ p:['Este programa aporta elementos para la suma de talento, enriquecimiento mutuo y esfuerzos compartidos en torno a objetivos comunes para el logro de resultados grupales y organizacionales con un alto nivel de calidad, cumplimiento y compromiso.','Ofrece modelos y criterios para propiciar la suma de esfuerzos que caracteriza a los equipos que capitalizan las habilidades y fortalezas de sus integrantes, se mantienen enfocados y orientados hacia sus objetivos, y generan mejores resultados.'],
+ c:[['Transformación y mejora personal','Con una metodología interactiva, dinámica y práctica, el factor esencial que da origen a los procesos de mejora personal: dejar el conformismo a partir de una sana insatisfacción y sustituir los modelos mentales obsoletos, en lo individual y en lo grupal.'],['Colaboración y trabajo en equipo','Con actividades de acercamiento, diálogo, toma de decisiones en conjunto y reto positivo, la diferencia entre los equipos con hábitos de individualismo y los que priorizan la colaboración, la aportación y la contribución a los objetivos compartidos.'],['Altos niveles de desempeño','Un modelo de análisis y valoración de los niveles de desempeño que permite detectar oportunidades de mejora y establecer acciones para lograrlo, para superar cualquier expectativa de los clientes internos.'],['Comunicación productiva','Criterios para que la comunicación permita acercamiento, diálogos significativos, entendimiento mutuo y trabajo hacia metas comunes: la comunicación no mejora por incrementar su frecuencia, sino su calidad.']],q:[]},
+{id:'accountability',k:'Taller',t:'Accountability y orientación a resultados',sub:'Responsabilidad personal y compromiso total con el logro',img:'',reto:'Una cultura de resultados',
+ corto:'Herramientas y prácticas para una cultura de responsabilidad personal y enfoque a resultados.',dur:'6 horas efectivas, sugeridas en 2 sesiones de 3 horas',ases:true,
+ p:['Este taller tiene por objetivo proporcionar herramientas, metodologías y prácticas que permitan a los participantes desarrollar una cultura de responsabilidad personal y enfoque a resultados, fortaleciendo el compromiso con los objetivos organizacionales y la capacidad de generar impacto en sus áreas de influencia.'],
+ c:[['Fundamentos de la cultura de accountability','El nuevo paradigma de la rendición de cuentas: su evolución en entornos de alta complejidad, la diferencia entre responsabilidad tradicional y accountability, los pilares del accountability personal y organizacional, las barreras internas que limitan el enfoque en resultados y la transición de una mentalidad de actividad a una de impacto medible.'],['Modelos mentales que obstaculizan o propician el compromiso total','El modelo de análisis sistémico para la autoobservación, el descubrimiento de los factores que determinan los resultados y el establecimiento de compromisos individuales, con técnicas para detectar ineficiencias y mantener la consistencia hacia los objetivos.'],['Comunicación para el logro','Comunicación productiva, comunicación asertiva y la importancia de los acuerdos de colaboración, para que cada integrante mantenga su compromiso total con el logro de sus objetivos.']],q:[]},
+{id:'intrapreneur',k:'Sesión',t:'Intrapreneur challenge',sub:'Una buena idea, bien estructurada y bien defendida',img:'img/f_grupo.webp',reto:'Una cultura de innovación',
+ corto:'Equipos que generan nuevas soluciones, productos o servicios y los defienden ante un panel.',
+ p:['Una sesión de trabajo energética y retadora en la que equipos de colaboradores asumen el reto de generar nuevas soluciones, productos o servicios para la organización. Se trata de construir una propuesta de impacto, con los elementos necesarios para presentarla como viable. Al final, cada equipo expone su proyecto ante un panel que lo analiza y ofrece una retroalimentación profunda.','El propósito es desarrollar una cultura de innovación en la que las personas ejerciten su creatividad y su capacidad de proponer, y comprueben que una buena idea, bien estructurada y bien defendida, puede convertirse en una oportunidad real para la organización.','Los participantes salen con una experiencia práctica de todo el proceso de innovación, desde la detección de la necesidad u oportunidad hasta la defensa de una propuesta. La organización obtiene propuestas concretas que pueden retomarse, además de dar una señal clara de que la creatividad y la iniciativa de sus colaboradores son valoradas.'],c:[],q:[]}];
+
+/* portadas propias de cada programa (no repiten las fotos de la galería) */
+const ICON={
+ transformacion:'<path d="M250 170h40v-30h40v-30h40V60" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M345 58l25-22 8 33" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>',
+ colaboracion:'<circle cx="285" cy="95" r="44" fill="none" stroke="#fff" stroke-width="12"/><circle cx="335" cy="95" r="44" fill="none" stroke="#ecc323" stroke-width="12"/><circle cx="310" cy="137" r="44" fill="none" stroke="#fff" stroke-width="12" opacity=".85"/>',
+ negociacion:'<rect x="240" y="55" width="100" height="62" rx="16" fill="#fff"/><path d="M262 117l-8 26 30-26z" fill="#fff"/><rect x="290" y="100" width="100" height="62" rx="16" fill="#ecc323"/><path d="M368 162l8 24-30-24z" fill="#ecc323"/><circle cx="318" cy="131" r="6" fill="#2b2f45"/><circle cx="340" cy="131" r="6" fill="#2b2f45"/><circle cx="362" cy="131" r="6" fill="#2b2f45"/>',
+ liderazgo:'<g stroke="#fff" stroke-width="7"><line x1="310" y1="60" x2="258" y2="120"/><line x1="310" y1="60" x2="362" y2="120"/><line x1="258" y1="120" x2="290" y2="175"/><line x1="362" y1="120" x2="330" y2="175"/><line x1="258" y1="120" x2="362" y2="120"/></g><circle cx="310" cy="60" r="20" fill="#ecc323"/><circle cx="258" cy="120" r="15" fill="#fff"/><circle cx="362" cy="120" r="15" fill="#fff"/><circle cx="290" cy="175" r="12" fill="#fff"/><circle cx="330" cy="175" r="12" fill="#fff"/>',
+ 'train-to-impact':'<rect x="290" y="45" width="44" height="80" rx="22" fill="#fff"/><path d="M270 110a42 42 0 0 0 84 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><line x1="312" y1="152" x2="312" y2="182" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M366 70q14 20 0 40M384 58q24 32 0 64" fill="none" stroke="#ecc323" stroke-width="8" stroke-linecap="round"/>',
+ 'gestion-cambio':'<path d="M262 112a50 50 0 0 1 86-35" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path d="M352 54v28h-28" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M362 112a50 50 0 0 1-86 35" fill="none" stroke="#ecc323" stroke-width="13" stroke-linecap="round"/><path d="M272 170v-28h28" fill="none" stroke="#ecc323" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>',
+ 'alto-desempeno':'<rect x="252" y="120" width="36" height="62" rx="6" fill="#fff"/><rect x="294" y="80" width="36" height="102" rx="6" fill="#ecc323"/><rect x="336" y="104" width="36" height="78" rx="6" fill="#fff"/><path d="M312 40l5 10 11 1.6-8 7.8 1.9 11-9.9-5.2-9.9 5.2 1.9-11-8-7.8 11-1.6z" fill="#fff"/>',
+ accountability:'<circle cx="312" cy="112" r="62" fill="none" stroke="#fff" stroke-width="11"/><circle cx="312" cy="112" r="38" fill="none" stroke="#fff" stroke-width="11"/><circle cx="312" cy="112" r="14" fill="#ecc323"/><path d="M312 112l62-50" stroke="#ecc323" stroke-width="9" stroke-linecap="round"/><path d="M366 56l16-4-4 16" fill="none" stroke="#ecc323" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+ intrapreneur:'<path d="M312 42a48 48 0 0 1 28 87v18h-56v-18a48 48 0 0 1 28-87z" fill="#ecc323"/><rect x="286" y="152" width="52" height="11" rx="5" fill="#fff"/><rect x="292" y="168" width="40" height="11" rx="5" fill="#fff"/><path d="M300 100l12 14 12-14" fill="none" stroke="#2b2f45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'};
+const BG={'gestion-cambio':['#2b2f45','#7d1a12'],'alto-desempeno':['#cb3225','#343950'],accountability:['#1d2032','#cb3225'],transformacion:['#cb3225','#7d1a12'],colaboracion:['#343950','#1d2032'],negociacion:['#2b2f45','#cb3225'],liderazgo:['#1d2032','#4a5070'],'train-to-impact':['#cb3225','#2b2f45'],intrapreneur:['#343950','#7d1a12']};
+const cover=(p,cls='')=>{const [a,b]=BG[p.id];return `<svg class="cov ${cls}" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(p.t)}"><defs><linearGradient id="bg-${p.id}${cls}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="225" fill="url(#bg-${p.id}${cls})"/><circle cx="312" cy="112" r="128" fill="#fff" opacity=".07"/><circle cx="312" cy="112" r="92" fill="#fff" opacity=".06"/><path d="M0 225C60 170 120 130 190 100" stroke="#fff" stroke-opacity=".12" stroke-width="26" fill="none"/><path d="M36 26l3.6 7.3 8 1.2-5.8 5.6 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.6 8-1.2z" fill="#ecc323"/>${ICON[p.id]}</svg>`;};
+/* percepciones de participantes (documento «Semblanza: percepciones») */
+const PAL=['original','innovador','aplicable','interesante','valioso','ágil','creativo','diferente','dinámico','excelente','práctico','útil','profundo','novedoso','actual','sorprendente','productivo'];
+const RINGS=[{v:92,t:'Mucho valor',d:'dicen que el programa les aporta mucho valor a sus actividades laborales.',q:'¿Qué tanto valor aporta este programa a tus actividades laborales?'},
+ {v:96,t:'Superó expectativas',d:'dicen que el taller superó sus expectativas.',q:'¿El taller cubrió tus expectativas?'},
+ {v:91,t:'Aplicación en gran medida',d:'consideran que podrán aplicar los contenidos a sus labores en gran medida.',q:'¿Qué tanto consideras que podrás aplicar los contenidos a tus labores?'}];
+const SD=[['tradicional','innovador',95.3],['cansado','dinámico',94.1],['teórico','práctico',92.5],['no aplicable','aplicable',95],['superficial','profundo',95.1],['lo mismo que conocía','distinto a lo que conocía',95.1],['de nivel básico','de alto nivel',96.1]];
+/* contenido fijo generado una vez */
+$('#trust').innerHTML=[...CLIENTES,...CLIENTES].map(c=>`<span>${esc(c)}</span>`).join('<span aria-hidden="true">·</span>');
+$('#retos').innerHTML=P.map(p=>`<a href="#${p.id}"><b>${esc(p.reto)}</b><span>${esc(p.corto)}</span><em>${p.k}: ${esc(p.t)} →</em></a>`).join('');
+$('#tst').innerHTML=[[T2[0],'colaboracion'],[T1[0],'transformacion'],[T2[1],'colaboracion'],[T1[2],'transformacion'],[T2[2],'colaboracion'],[T1[3],'transformacion']].map(([q,id])=>{const p=P.find(x=>x.id===id);return `<blockquote class="q"><p>${esc(q)}</p><footer>Participante · conferencia «${esc(p.t)}»</footer></blockquote>`;}).join('');
+const card=p=>`<a class="pc" href="#${p.id}"><div class="im">${cover(p,'c')}<span>${p.k}</span></div><div class="bd"><h3>${esc(p.t)}</h3><p>${esc(p.corto)}</p><em>Ver programa →</em></div></a>`;
+$('#pcards').innerHTML=P.map(card).join('');
+{const sz=[54,50,48,44,42,40,38,36,36,34,32,30,30,28,26,26,24],col=['#2b2f45','#cb3225','#2b2f45','#4a5070','#cb3225','#2b2f45','#7d1a12','#4a5070'];
+ const order=[3,1,6,0,9,2,12,4,7,14,5,10,15,8,13,11,16];
+ $('#cloud').innerHTML=order.map((i,k)=>`<span style="font-size:${sz[i]}px;color:${col[i%col.length]};transition-delay:${k*45}ms">${PAL[i]}</span>`).join('');}
+const C=2*Math.PI*52;
+$('#rings').innerHTML=RINGS.map(r=>`<div class="ring"><div class="wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bgc" cx="60" cy="60" r="52"/><circle class="fg" cx="60" cy="60" r="52" data-v="${r.v}"/></svg><b>+${r.v}%<small>de los participantes</small></b></div><div><h3>${r.t}</h3><p>${r.d}</p><p class="rq">${r.q}</p></div></div>`).join('');
+$('#sdif').innerHTML=SD.map(([a,b,v])=>`<div class="sdr"><span>${a}</span><div class="bar" role="img" aria-label="Más cerca de ${b} que de ${a}"><i class="dot" data-v="${v}"></i></div><span>${b}</span></div>`).join('');
+{const play=el=>{if(el.id==='cloud')el.classList.add('vis');el.querySelectorAll('.fg').forEach(c=>c.style.strokeDasharray=(C*c.dataset.v/100)+' 1000');el.querySelectorAll('.dot').forEach(d=>d.style.left=d.dataset.v+'%');};
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const targets=[$('#cloud'),$('#rings'),$('#sdif')];
+ if(reduce||!('IntersectionObserver' in window))targets.forEach(play);
+ else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){play(e.target);io.unobserve(e.target);}}),{threshold:.25});targets.forEach(t=>io.observe(t));}}
+$('#esp').innerHTML=ESP.map(e=>`<span>${esc(e)}</span>`).join('');
+const plist=f=>{$('#plist').innerHTML=P.filter(p=>!f||p.k===f).map(p=>`<a class="pl" href="#${p.id}">${cover(p,'l')}<div class="bd"><div class="tg"><span>${p.k}</span><span>Presencial · virtual · híbrida</span></div><h3>${esc(p.t)}</h3><p style="font-weight:600;color:var(--ink)">${esc(p.sub)}</p><p>${esc(p.corto)}</p><em>Ver programa completo →</em></div></a>`).join('');};
+plist('');
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));plist(b.dataset.f);});
+$('#f-programa').insertAdjacentHTML('beforeend',P.map(p=>`<option value="${esc(p.t)}">${p.k}: ${esc(p.t)}</option>`).join(''));
+$('#yr').textContent=new Date().getFullYear();
+
+function detail(p){
+ const wa='https://wa.me/'+WA+'?text='+encodeURIComponent(`Hola Rafael, me interesa ${p.k.toLowerCase()} «${p.t}» para un evento.`);
+ const otros=P.filter(x=>x!==p).slice(0,3);
+ $('#pdet').innerHTML=`<section class="pdh band"><div class="in"><div><a class="back" href="#programas">← Todos los programas</a><br><span class="tag">${p.k}</span><h1>${esc(p.t)}</h1><p class="sub">${esc(p.sub)}</p><div class="ctas"><a class="btn r" href="#contratar" data-prog="${esc(p.t)}">Solicitar propuesta</a>${p.pdf?`<a class="btn o" style="color:#fff" href="${p.pdf}" target="_blank" rel="noopener">Ficha en PDF</a>`:''}</div></div>${cover(p,'d')}</div></section>
+ <section class="pdb band"><div class="in"><div>${p.p.map(x=>`<p>${esc(x)}</p>`).join('')}
+ ${p.ideal?`<h2>Ideal para</h2><ul class="ideal">${p.ideal.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+ ${p.c.length?`<h2>Contenidos</h2><ol class="cont">${p.c.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}</ol>`:''}
+ ${p.q.length?`<h2>Lo que dicen los participantes</h2><div style="display:grid;gap:12px">${p.q.map(q=>`<div class="pq"><p>«${esc(q)}»</p><small>Participante</small></div>`).join('')}</div>`:''}</div>
+ <aside class="aside"><div class="box"><h3>¿Lo quieres para tu equipo?</h3><dl><dt>Formato</dt><dd>${p.k}</dd><dt>Modalidades</dt><dd>Presencial, virtual o híbrida</dd><dt>Idiomas</dt><dd>Español o inglés</dd>${p.dur?`<dt>Duración</dt><dd>${esc(p.dur)}</dd>`:''}</dl>${p.ases?`<p style="font-size:15px;color:#cfd3e4;margin:0 0 12px">También se imparte en forma individual, como asesoría personalizada.</p>`:''}<a class="btn y" href="#contratar" data-prog="${esc(p.t)}">Solicitar propuesta</a><a class="btn o" href="${wa}" target="_blank" rel="noopener">Preguntar por WhatsApp</a></div></aside></div></section>
+ <section class="band" style="padding-top:0"><div class="in"><h2 style="font-size:36px">Otros programas</h2><div class="more">${otros.map(card).join('')}</div></div></section>`;
+ $('#pdet').querySelectorAll('[data-prog]').forEach(a=>a.onclick=()=>{$('#f-programa').value=a.dataset.prog;});
+}
+/* rutas */
+const VIEWS=['inicio','programas','sobre-rafael','contratar'];
+function route(){
+ let h=decodeURIComponent(location.hash.slice(1))||'inicio';const p=P.find(x=>x.id===h);
+ let view=p?'programa':VIEWS.includes(h)?h:null,anchor=null;
+ if(!view){const el=document.getElementById(h);if(el){const v=el.closest('[data-view]');view=v?v.dataset.view:'inicio';anchor=el;}else view='inicio';}
+ if(p)detail(p);
+ document.querySelectorAll('[data-view]').forEach(v=>v.classList.toggle('on',v.dataset.view===view));
+ document.querySelectorAll('.top nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(p?'programas':view)));
+ $('.top nav').classList.remove('open');
+ document.title=(p?p.t+' · ':view==='inicio'?'':({programas:'Programas','sobre-rafael':'Sobre Rafael',contratar:'Contratar'}[view]+' · '))+'Rafael González · Speaker';
+ if(anchor)anchor.scrollIntoView();else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+$('.burger').onclick=e=>{const n=$('.top nav');n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',n.classList.contains('open'));};
+
+/* formulario: arma el mensaje y lo abre en WhatsApp o en el correo */
+let via='wa';$('#frm').querySelectorAll('[data-via]').forEach(b=>b.onclick=()=>via=b.dataset.via);
+$('#frm').onsubmit=e=>{e.preventDefault();const f=e.target,v=n=>(f.elements[n].value||'').trim();
+ if(!v('nombre')||!v('empresa')){$('#fmsg').textContent='Escribe al menos tu nombre y tu empresa.';(v('nombre')?f.elements.empresa:f.elements.nombre).focus();return;}
+ const L=[['Nombre','nombre'],['Empresa','empresa'],['Cargo','cargo'],['Correo','correo'],['Teléfono','tel'],['Tipo de evento','tipo'],['Programa de interés','programa'],['Fecha tentativa','fecha'],['Asistentes','asist'],['Modalidad','modo'],['Sede','sede'],['Objetivo','obj']].filter(([,n])=>v(n)).map(([a,n])=>a+': '+v(n));
+ const txt='Hola Rafael, quiero información para contratarte.\n\n'+L.join('\n');
+ const url=via==='wa'?'https://wa.me/'+WA+'?text='+encodeURIComponent(txt):'mailto:'+MAIL+'?subject='+encodeURIComponent('Solicitud de propuesta · '+v('empresa'))+'&body='+encodeURIComponent(txt);
+ const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ $('#fmsg').textContent=via==='wa'?'Se abrió WhatsApp con tu solicitud; solo presiona enviar.':'Se abrió tu correo con la solicitud; solo presiona enviar. Si no se abrió, escribe a '+MAIL+'.';};
+}
+</script>
+</body>
+</html>
