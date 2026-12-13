@@ -618,7 +618,7 @@ function route(){
  document.querySelectorAll('[data-view]').forEach(v=>v.classList.toggle('on',v.dataset.view===view));
  document.querySelectorAll('.top nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(p?'programas':view)));
  $('.top nav').classList.remove('open');
- document.title=(p?p.t+' · ':view==='inicio'?'':({programas:'Programas','sobre-rafael':'Sobre Rafael',contratar:'Contratar'}[view]+' · '))+'Rafael González · Speaker';
+ document.title=(p?p.t+' · ':view==='inicio'?'':({programas:'Programas','sobre-rafael':'Sobre Rafael',contratar:'Contratar'}[view]+' · '))+(view==='inicio'&&!p?'Rafael González · Conferencista en negociación y liderazgo · Train!':'Rafael González · Speaker');
  if(anchor)anchor.scrollIntoView();else window.scrollTo(0,0);
  if(view==='sobre-rafael')impPlay();
 }
